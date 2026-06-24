@@ -85,3 +85,6 @@ AUC-ROC, Gini coefficient, KS-statistic, and PSI against the standard regulatory
   approach for credit risk) and SMOTE (shown as a benchmark).
 - The scorecard uses standard Points-to-Double-the-Odds (PDO) scaling, the same approach used in
   FICO-style scorecards.
+
+## Author
+Adarsh Bind
